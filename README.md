@@ -1,7 +1,8 @@
 <div align="center">
   <img src="A6667BF9-33DE-482E-8578-9F635807162B.png" width="100%" alt="Elhoseny Hassan - AI Engineer" />
 </div>
-Hi, I’m Elhoseny Hassan 👋
+
+Hi, I'm Elhoseny Hassan 👋
 
 AI Engineer | GenAI & LLM Systems | Data Science
 
@@ -50,7 +51,7 @@ Monitoring & Deployment
 
 💻 Featured Projects
 
-1. GenAI Multi-Agent University Assistant
+### 1. GenAI Multi-Agent University Assistant
 
 FastAPI | MongoDB | Groq | LangGraph | JWT/RBAC | Langfuse
 
@@ -60,9 +61,19 @@ FastAPI | MongoDB | Groq | LangGraph | JWT/RBAC | Langfuse
 * Developed a risk-detection pipeline to identify struggling students and trigger remediation plans.
 * Supported bilingual Arabic and English student assistance.
 
-🔗 View Repository
+🔗 [GitHub Repository](https://github.com/elhoseny007/Kayfa_LMS) | [Demo](https://drive.google.com/file/d/1xI3zYmdLBcAaX28R7Fw_TH5MQ6w0RL2x/view?usp=drive_link)
 
-2. SonnaAI – AI Desktop Assistant
+### 2. AI-Powered Agentic Sales & Enterprise RAG Platform
+
+LlamaIndex | Groq (Qwen) | MCP (Python + Node.js) | HubSpot CRM | MongoDB Atlas | Langfuse | Streamlit
+
+* Designed an AI-powered sales chatbot integrated with HubSpot CRM to engage prospective students and answer diploma program inquiries, reducing response and interaction time by 30%.
+* Orchestrated MCP microservices using Python and Node.js for real-time lead capture and CRM synchronization without interrupting the conversational flow.
+* Optimized retrieval from generic Top-K to contextual Top-2 retrieval, reducing token consumption by 18.4% while maintaining answer accuracy.
+
+🔗 [GitHub Repository](https://github.com/elhoseny007/Task_Week3_Sales_Agent) | [Demo](https://www.linkedin.com/posts/elhoseny-hassan-65561b191_aiagents-llamaindex-rag-ugcPost-7477691513674637313-RbCc/)
+
+### 3. SonnaAI – AI Desktop Assistant
 
 Python | FastAPI | RAG | FAISS | BM25 | Groq
 
@@ -71,9 +82,9 @@ Python | FastAPI | RAG | FAISS | BM25 | Groq
 * Designed backend services for coding assistance, research, and document interaction.
 * Focused on efficient AI workflows and lightweight deployment.
 
-🔗 View Repository
+🔗 [GitHub Repository](https://github.com/elhoseny007/Personal_PC_Assistant)
 
-3. Bank Customer Churn Analysis
+### 4. Bank Customer Churn Analysis
 
 Python | Pandas | Scikit-learn | Random Forest | Data Visualization
 
@@ -82,9 +93,9 @@ Python | Pandas | Scikit-learn | Random Forest | Data Visualization
 * Improved Random Forest recall from approximately 15% to 40%.
 * Identified high-risk customer segments to support retention decisions.
 
-🔗 View Repository
+🔗 [GitHub Repository](https://github.com/elhoseny007/banking_churn_analysis) | [Project Post](https://lnkd.in/p/g3K5j7u9)
 
-4. CIB – Data Analysis Internship Project
+### 5. CIB – Data Analysis Internship Project
 
 Python | Pandas | Scikit-learn
 
@@ -94,7 +105,7 @@ Python | Pandas | Scikit-learn
 
 ⸻
 
-📈 What I’m Currently Improving
+📈 What I'm Currently Improving
 
 * Designing production-ready LLM applications.
 * Building reliable multi-agent workflows.
@@ -104,13 +115,15 @@ Python | Pandas | Scikit-learn
 
 ⸻
 
-🤝 Let’s Connect
+🤝 Let's Connect
 
-* GitHub: elhoseny007
-* LinkedIn: Elhoseny Hassan
+* GitHub: [elhoseny007](https://github.com/elhoseny007)
+* LinkedIn: [Elhoseny Hassan](http://www.linkedin.com/in/elhoseny-hassan-65561b191)
 
-I’m always interested in collaborating on AI, GenAI, LLM, and Data Science projects.
+I'm always interested in collaborating on AI, GenAI, LLM, and Data Science projects.
 
 ⸻
 
 ⭐ Building intelligent systems, one project at a time.
+
+
