@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="github-banner.png" width="100%" alt="Elhoseny Hassan - AI Engineer" />
+  <img src="A6667BF9-33DE-482E-8578-9F635807162B.png" width="100%" alt="Elhoseny Hassan - AI Engineer" />
 </div>
 Hi, I’m Elhoseny Hassan 👋
 
