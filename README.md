@@ -1,25 +1,113 @@
+Hi, I’m Elhoseny Hassan 👋
 
+AI Engineer | GenAI & LLM Systems | Data Science
 
-Agentic RAG chatbot for a student information system, with role-based access control and tracing.
-Python Agentic RAG MCP JWT/RBAC Langfuse
+I build intelligent applications that combine Artificial Intelligence, Large Language Models, and Data Science to solve real-world problems.
 
-SonnaAI: Personal PC Assistant
+My focus is on designing AI-powered systems, building multi-agent architectures, developing RAG pipelines, and transforming data into actionable business insights.
 
-Assistant with hybrid search, reranking, semantic caching, web search and Google Drive access.
-FastAPI Groq FAISS BM25 Tavily
+* 🎓 B.Sc. in Computer Science – Artificial Intelligence
+* 🤖 Interested in AI Engineering, LLM Applications, and Agentic Systems
+* 📊 Experienced in Machine Learning, Data Analysis, and Predictive Modeling
+* 🛠️ Focused on building practical, scalable AI solutions
 
-ECG Arrhythmia Classification
+⸻
 
-CNN + GRU model on PTB-XL and MIT-BIH, reaching 97.6% accuracy.
-Deep Learning CNN GRU
+🚀 Technical Skills
 
-🧰 Tech Stack
+AI & Generative AI
 
-LLM & RAG: MCP, LlamaIndex, ChromaDB, FAISS, Langfuse
-Deep Learning: CNN, GRU, LSTM, CRNN
-Backend & Apps: Python, FastAPI, Streamlit
+* LLMs, RAG, Agentic AI, Multi-Agent Systems
+* LangChain, LangGraph, LlamaIndex, CrewAI
+* MCP, Tool Calling, Prompt Engineering
+* OpenAI API, Groq, Whisper
+* Vector Search, BM25, FAISS, ChromaDB
 
-💼 Experience
+Machine Learning & Data Science
 
-	•	Kayfa Education: built data and AI platforms.
-	•	CIB (internship): analyzed banking transaction data and built ML models.
+* Scikit-learn, XGBoost, LightGBM, CatBoost
+* Classification, Regression, Clustering
+* Feature Engineering, Model Evaluation
+* Pandas, NumPy, Matplotlib, Seaborn
+
+Backend & Databases
+
+* Python, FastAPI, REST APIs
+* MongoDB, SQL
+* JWT, Authentication, RBAC
+* Docker
+
+Monitoring & Deployment
+
+* Langfuse, Streamlit
+* Git, GitHub
+* Azure Fundamentals
+
+⸻
+
+💻 Featured Projects
+
+1. GenAI Multi-Agent University Assistant
+
+FastAPI | MongoDB | Groq | LangGraph | JWT/RBAC | Langfuse
+
+* Designed a multi-agent architecture with supervisor-based query routing.
+* Built specialized agents for academic Q&A, quiz generation, and resource discovery.
+* Implemented an LLM-as-Judge feedback loop to improve agent strategies.
+* Developed a risk-detection pipeline to identify struggling students and trigger remediation plans.
+* Supported bilingual Arabic and English student assistance.
+
+🔗 View Repository
+
+2. SonnaAI – AI Desktop Assistant
+
+Python | FastAPI | RAG | FAISS | BM25 | Groq
+
+* Developing a desktop AI assistant with multiple operational modes.
+* Integrated document-based question answering using hybrid retrieval.
+* Designed backend services for coding assistance, research, and document interaction.
+* Focused on efficient AI workflows and lightweight deployment.
+
+🔗 View Repository
+
+3. Bank Customer Churn Analysis
+
+Python | Pandas | Scikit-learn | Random Forest | Data Visualization
+
+* Analyzed customer behavior to identify churn patterns.
+* Built a predictive model to detect customers at risk of leaving.
+* Improved Random Forest recall from approximately 15% to 40%.
+* Identified high-risk customer segments to support retention decisions.
+
+🔗 View Repository
+
+4. CIB – Data Analysis Internship Project
+
+Python | Pandas | Scikit-learn
+
+* Worked with more than 10,000 banking transactions.
+* Explored transaction patterns, customer behavior, and potential anomalies.
+* Developed a machine learning prototype to support analytical insights.
+
+⸻
+
+📈 What I’m Currently Improving
+
+* Designing production-ready LLM applications.
+* Building reliable multi-agent workflows.
+* Improving RAG retrieval and evaluation.
+* Strengthening Machine Learning and Data Science fundamentals.
+* Learning cloud deployment and AI system monitoring.
+
+⸻
+
+🤝 Let’s Connect
+
+* GitHub: elhoseny007
+* LinkedIn: Elhoseny Hassan
+
+I’m always interested in collaborating on AI, GenAI, LLM, and Data Science projects.
+
+⸻
+
+⭐ Building intelligent systems, one project at a time.
