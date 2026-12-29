@@ -1,2 +1,25 @@
-# Elhoseny-hassan
-2025 Computer Science graduate (AI major) building predictive models and GenAI apps for business. Hands-on with churn and risk scoring, RAG and LLM agents (LangChain, LlamaIndex, OpenAI, Groq), SQL, Python (Pandas, Scikit-learn), FastAPI, Docker and Streamlit. Turns technical results into clear dashboards and recommendations.
+
+
+Agentic RAG chatbot for a student information system, with role-based access control and tracing.
+Python Agentic RAG MCP JWT/RBAC Langfuse
+
+SonnaAI: Personal PC Assistant
+
+Assistant with hybrid search, reranking, semantic caching, web search and Google Drive access.
+FastAPI Groq FAISS BM25 Tavily
+
+ECG Arrhythmia Classification
+
+CNN + GRU model on PTB-XL and MIT-BIH, reaching 97.6% accuracy.
+Deep Learning CNN GRU
+
+🧰 Tech Stack
+
+LLM & RAG: MCP, LlamaIndex, ChromaDB, FAISS, Langfuse
+Deep Learning: CNN, GRU, LSTM, CRNN
+Backend & Apps: Python, FastAPI, Streamlit
+
+💼 Experience
+
+	•	Kayfa Education: built data and AI platforms.
+	•	CIB (internship): analyzed banking transaction data and built ML models.
