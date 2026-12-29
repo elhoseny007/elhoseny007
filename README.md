@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="github-banner.png" width="100%" alt="Elhoseny Hassan - AI Engineer" />
+</div>
 Hi, I’m Elhoseny Hassan 👋
 
 AI Engineer | GenAI & LLM Systems | Data Science
