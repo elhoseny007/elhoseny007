@@ -125,5 +125,3 @@ I'm always interested in collaborating on AI, GenAI, LLM, and Data Science proje
 ⸻
 
 ⭐ Building intelligent systems, one project at a time.
-
-
